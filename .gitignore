@@ -1,0 +1,19 @@
+# --- Large data files (DON'T push) ---
+data/*.csv
+data/*.parquet
+data/*.zip
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Virtual envs ---
+venv/
+.env/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
